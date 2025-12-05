@@ -1,0 +1,10 @@
+B="aruna"
+print(B)
+print(type(B))
+print(B[0:6])
+print(B[0:7])
+print(B[0:8])
+print(B[0:9])
+print(B[2:6])
+print(B[-5:])
+print(B[0:6])
